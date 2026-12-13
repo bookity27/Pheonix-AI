@@ -1,2 +1,2 @@
 # Pheonix-AI
-Upload the ai here as gguf with git.
+The new LLM that maybe is Suitable for you.
